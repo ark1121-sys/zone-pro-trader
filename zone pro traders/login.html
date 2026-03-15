@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - Zone Pro Trader</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+          theme: {
+            extend: {
+              colors: {
+                'accent-main': '#4CAF50',
+                'accent-light': '#81C784',
+                'accent-dark': '#388E3C',
+              },
+              fontFamily: {
+                'inter': ['Inter', 'sans-serif'],
+              }
+            }
+          }
+        }
+    </script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+    </style>
+</head>
+<body class="bg-gray-50 min-h-screen flex items-center justify-center p-4">
+
+    <div class="bg-white rounded-3xl shadow-2xl w-full max-w-5xl overflow-hidden flex flex-col md:flex-row min-h-[600px]">
+        
+        <!-- Left Side: Branding & Info -->
+        <div class="w-full md:w-1/2 bg-gradient-to-br from-green-50 to-green-100 p-8 md:p-12 flex flex-col justify-between relative">
+            <div>
+                <h1 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">Welcome to <br/>Zone Pro Trader</h1>
+                <p class="text-gray-600">To keep connected with us please login with your personal info.</p>
+            </div>
+
+            <!-- Illustration Area -->
+            <div class="flex-grow flex items-center justify-center my-8">
+                <div class="relative w-64 h-64 bg-black rounded-full flex items-center justify-center shadow-2xl overflow-hidden border-4 border-green-500/20">
+                     <img src="logo bg.png" alt="Zone Pro Trader Logo" class="w-full h-full object-contain hover:scale-105 transition-transform duration-500">
+                </div>
+            </div>
+
+            <!-- Community Box -->
+            <div class="bg-white/60 backdrop-blur-sm p-4 rounded-xl border border-white/50 flex items-center gap-4 shadow-sm cursor-pointer hover:bg-white/80 transition-colors">
+                <div class="bg-black text-white p-2 rounded-full">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+                </div>
+                <div>
+                    <div class="font-bold text-sm flex items-center gap-1">
+                        Join Zone Pro Trader Community 
+                        <svg class="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path></svg>
+                    </div>
+                    <div class="text-xs text-gray-500">Access Support, Share insights and stay in the know effortlessly.</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Right Side: Login Form -->
+        <div class="w-full md:w-1/2 bg-white p-8 md:p-12 flex flex-col justify-center">
+            <div class="max-w-md mx-auto w-full">
+                <h2 class="text-2xl font-bold text-gray-900 mb-2">Login to Your account</h2>
+                <p class="text-sm text-gray-500 mb-8">Don't have an account? <a href="#" class="text-accent-main font-bold hover:underline">Sign Up</a></p>
+
+                <form class="space-y-4" onsubmit="event.preventDefault(); window.location.href='dashboard.html';">
+                    <!-- Email Input -->
+                    <div class="relative">
+                        <label class="block text-xs text-gray-500 mb-1 ml-1">Email/Phone Number</label>
+                        <div class="relative">
+                            <input name="identifier" type="text" placeholder="Enter your email or phone" class="w-full bg-gray-50 border border-gray-200 rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-green-500 transition-colors" required>
+                            <button type="button" class="absolute right-3 top-1/2 transform -translate-y-1/2 text-gray-400 hover:text-gray-600">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m15 9-6 6"/><path d="m9 9 6 6"/></svg>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Password Input -->
+                    <div class="relative">
+                        <label class="block text-xs text-gray-500 mb-1 ml-1">Login Password</label>
+                        <div class="relative">
+                            <input type="password" placeholder="Enter your password" class="w-full bg-gray-50 border border-gray-200 rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-green-500 transition-colors" required>
+                            <button type="button" class="absolute right-3 top-1/2 transform -translate-y-1/2 text-gray-400 hover:text-gray-600">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9.88 9.88a3 3 0 1 0 4.24 4.24"/><path d="M10.73 5.08A10.43 10.43 0 0 1 12 5c7 0 10 7 10 7a13.16 13.16 0 0 1-1.67 2.68"/><path d="M6.61 6.61A13.526 13.526 0 0 0 2 12s3 7 10 7a9.74 9.74 0 0 0 5.39-1.61"/><line x1="2" x2="22" y1="2" y2="22"/></svg>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="flex justify-between items-center text-sm">
+                        <a href="#" class="font-bold text-gray-700 hover:text-accent-main underline">Forgot Password?</a>
+                    </div>
+
+                    <button type="submit" class="w-full bg-accent-main text-white font-bold py-3 rounded-lg hover:bg-accent-dark transition-colors shadow-lg shadow-green-200">
+                        Log In
+                    </button>
+                </form>
+
+                <div class="relative my-8">
+                    <div class="absolute inset-0 flex items-center">
+                        <div class="w-full border-t border-gray-200"></div>
+                    </div>
+                    <div class="relative flex justify-center text-xs text-gray-500">
+                        <span class="bg-white px-2">Or continue with</span>
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-3 gap-4">
+                    <button class="flex items-center justify-center px-4 py-2 border border-gray-200 rounded-lg hover:bg-gray-50 transition-colors">
+                        <svg class="w-5 h-5" viewBox="0 0 24 24"><path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"/><path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"/><path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z" fill="#FBBC05"/><path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="#EA4335"/></svg>
+                        <span class="ml-2 text-sm font-medium text-gray-700">Google</span>
+                    </button>
+                    <button class="flex items-center justify-center px-4 py-2 border border-gray-200 rounded-lg hover:bg-gray-50 transition-colors">
+                        <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor"><path d="M17.05 20.28c-.98.95-2.05.8-3.08.35-1.09-.46-2.09-.48-3.24 0-1.44.62-2.2.44-3.06-.35C2.79 15.25 3.51 7.59 9.05 7.31c1.35.07 2.29.74 3.08.74 1.18 0 2.29-1.23 3.57-1.23.6 0 2.72.16 3.84 1.7-3.03 1.55-2.47 5.15 1.07 6.55-.38 1.45-1.12 3.12-2.56 5.21zm-3.69-14.73c.47-1.11.13-2.24 0-2.45 1.25.13 2.43 1.02 2.72 2.37.16.73-.02 1.62-.64 2.27-.72.76-1.89 1.18-2.66 1.05-.1-.95.07-2.06.58-3.24z"/></svg>
+                        <span class="ml-2 text-sm font-medium text-gray-700">Apple</span>
+                    </button>
+                    <button class="flex items-center justify-center px-4 py-2 border border-gray-200 rounded-lg hover:bg-gray-50 transition-colors">
+                        <svg class="w-5 h-5 text-blue-600" fill="currentColor" viewBox="0 0 24 24"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+                        <span class="ml-2 text-sm font-medium text-gray-700">Facebook</span>
+                    </button>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+</body>
+<script>
+  (function() {
+    const form = document.querySelector('form');
+    if (!form) return;
+    form.addEventListener('submit', function(e) {
+      e.preventDefault();
+      let uid = localStorage.getItem('zp_uid');
+      const idInput = form.querySelector('[name="identifier"]');
+      const identifier = idInput ? idInput.value.trim() : '';
+      if (identifier) {
+        localStorage.setItem('zp_user', identifier);
+      }
+      if (!uid) {
+        // Generate a simple client id
+        uid = 'uid_' + Math.random().toString(36).slice(2) + Date.now().toString(36);
+        localStorage.setItem('zp_uid', uid);
+      }
+      window.location.href = 'dashboard.html';
+    });
+  })();
+</script>
+</html>
